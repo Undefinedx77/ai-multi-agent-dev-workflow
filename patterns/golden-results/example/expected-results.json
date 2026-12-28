@@ -1,0 +1,8 @@
+{
+  "_note": "Synthetic example. Expected outputs of shippingQuote() for three made-up parcels, computed by hand (see shipping.ts).",
+  "cases": [
+    { "id": "parcel-1", "weight_kg": 0.4, "zone": "local", "quote_cents": 500, "tier": "letter" },
+    { "id": "parcel-2", "weight_kg": 3, "zone": "local", "quote_cents": 900, "tier": "parcel" },
+    { "id": "parcel-3", "weight_kg": 12.5, "zone": "national", "quote_cents": 4350, "tier": "freight" }
+  ]
+}
