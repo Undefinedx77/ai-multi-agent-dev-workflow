@@ -23,12 +23,12 @@ At the time of writing, repositories 1–5 had passed the automated gate and bee
 
 | Repo | Tests | Security findings | Self-review findings |
 |---|---|---|---|
-| 1. re-deal-intelligence | 199 | 12 | 2 |
+| 1. re-deal-intelligence | 200 | 12 | 3 |
 | 2. b2b-lead-scoring-engine | 191 | 6 | 2 |
 | 3. n8n-automation-library | 95 | 7 | 3 |
 | 4. ai-content-pipeline | 133 | 8 | 3 |
 | 5. local-service-site-template | 62 | 6 | 5 |
-| **Total** | **680** | **39** | **15** |
+| **Total** | **681** | **39** | **16** |
 
 **Security findings by severity:** 1 High, 10 Medium, 18 Low, 7 Info, 2 Policy, 1 Process.
 **By status:** 33 fixed, 4 accepted with a written reason, 2 documented as known behavior, **0 open**.

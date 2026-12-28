@@ -67,9 +67,9 @@ From this repo's own test run:
 
 From the five repositories built with this process (counts from their `SECURITY-AUDIT.md` and `REVIEW-REPORT.md` files; details in [docs/CASE-STUDY.md](docs/CASE-STUDY.md)):
 
-- **680 tests** across the five repos.
+- **681 tests** across the five repos.
 - **39 security findings**: 33 fixed, 4 accepted with a written reason, 2 documented, **0 open**.
-- **15 findings from the builder's own review**, recorded the same way.
+- **16 findings from the builder's own review**, recorded the same way.
 
 No time-saved or productivity figures: none were measured.
 
