@@ -1,0 +1,15 @@
+{
+  "name": "Lead intake (synthetic example)",
+  "entry": ["webhook"],
+  "nodes": [
+    { "id": "webhook", "type": "trigger.webhook" },
+    { "id": "validate", "type": "code", "params": { "language": "javascript" } },
+    { "id": "score", "type": "code" },
+    { "id": "notify", "type": "http.request", "external": true, "disabled": true, "credential": "crm-api", "params": { "url": "https://crm.example.com/leads", "headers": { "authorization": "" } } }
+  ],
+  "edges": [
+    { "from": "webhook", "to": "validate" },
+    { "from": "validate", "to": "score" },
+    { "from": "score", "to": "notify" }
+  ]
+}
