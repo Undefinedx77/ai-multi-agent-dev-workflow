@@ -6,7 +6,7 @@ This process was used to build the repositories in this portfolio. Every number 
 
 Eight repositories were planned: four TypeScript tools, an n8n workflow library and a site template (all rebuilt from private projects), this repo, and a GitHub profile README. The rule was that nothing private leaves: every repo gets fresh git history, synthetic data, and a security audit with zero open findings before verification.
 
-At the time of writing, all eight had passed the automated gate and been pushed as private repositories. None was public. A separate Claude session had reviewed all eight on pinned commits, and its findings were fixed or recorded (below). The repo owner's own review was still in progress.
+At the time of writing, all eight had passed the automated gate and been pushed as private repositories. None was public. A separate Claude session had reviewed all eight on pinned commits, and its findings were fixed or recorded (below). The repo owner reviewed all eight on 2026-12-27.
 
 ## The phases
 
@@ -33,7 +33,7 @@ At the time of writing, all eight had passed the automated gate and been pushed 
 | **Total** | **895** | **59** | **29** |
 
 **Security findings by severity:** 4 High, 16 Medium, 24 Low, 10 Info, 3 Policy, 2 Process.
-**By status:** 49 fixed, 5 accepted with a written reason, 5 documented as known behavior, **0 open in the files**. (One fix, repo 5's F-07, still has its old wording in that repository's git history; see its REVIEW-REPORT.md.)
+**By status:** 49 fixed, 5 accepted with a written reason, 5 documented as known behavior, **0 open**. (Repo 5's F-07 was closed by replacing that repository's git history, so the removed wording is in no commit.)
 **Found by the independent review:** 6 of the 59 (repo 7: F-11 to F-15; repo 5: F-07).
 
 ## What the gates caught
@@ -73,6 +73,5 @@ The lesson recorded here is that self-review found three security gaps in repo 7
 
 ## What this case study doesn't claim
 
-- No result from the owner's review: it was in progress when this was written.
 - No measure of time or effort saved.
 - No users or production use of any repository.

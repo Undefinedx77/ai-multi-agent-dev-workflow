@@ -6,10 +6,12 @@
 |---|---|
 | Self-review during the build (Claude Code) | Done, below |
 | Independent review | Separate Claude session on commit `3eb0ca4`, 2026-12-27. Findings: 1, all fixed or recorded (see "Independent review findings"). |
-| Owner review (Joey Al) | Not yet recorded |
+| Owner review (Joey Al) | Done, 2026-12-27: read the README on GitHub and reviewed the repository |
 | Gemini review | Not done: the CLI's free sign-in no longer supports this client. Not claimed anywhere |
 
-The README's "How this was built" line is: "Built with Claude Code. Independently reviewed in a separate Claude session. Details in REVIEW-REPORT.md." The owner review is added to it, and to this table, once Joey Al confirms he has read the README on GitHub.
+The README's "How this was built" line is: "Built with Claude Code. Independently reviewed in a separate Claude session, and reviewed by Joey Al. Details in REVIEW-REPORT.md."
+
+Owner review: Joey Al, 2026-12-27
 
 ## Phase 5 results (fresh clone, commit `c28307a`)
 
@@ -43,7 +45,6 @@ The scratch folder was deleted afterwards. Step 5 (handing the master prompt to 
 
 ## Open items
 
-- The owner review (Joey Al), not yet recorded.
 - The case-study counts are as of 2026-12-27; update them if the five repos' records change after review.
 
 ## Fix pass (2026-12-27)
