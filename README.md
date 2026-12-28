@@ -63,7 +63,7 @@ Node 22.13 or newer. No keys or accounts.
 From this repo's own test run:
 
 - **52 tests** in 4 files, all passing: the scanner, the golden-results loader and its example, the workflow checker, and the template checks (including the quickstart's copy-and-fill flow in a temp folder).
-- **Coverage of `patterns/` and `scripts/`: 94.5% of lines, 90.7% of branches** (CI fails under 80% for `patterns/`).
+- **Coverage of `patterns/` and `scripts/`: 94.8% of lines, 90.7% of branches** (CI fails under 80% for `patterns/`).
 
 From the five repositories built with this process (counts from their `SECURITY-AUDIT.md` and `REVIEW-REPORT.md` files; details in [docs/CASE-STUDY.md](docs/CASE-STUDY.md)):
 

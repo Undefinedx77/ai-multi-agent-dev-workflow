@@ -18,7 +18,7 @@ The README's "How this was built" line ("Built with Claude Code. Reviewed by Joe
 | `npm ci`, `npm audit` | OK, 0 vulnerabilities |
 | typecheck (strict), lint | OK |
 | tests | 52 passed in 4 files, three runs, no flakes |
-| coverage (`patterns/`, `scripts/`) | 94.5% lines / 90.7% branches |
+| coverage (`patterns/`, `scripts/`) | 94.8% lines (94.5% statements) / 90.7% branches |
 | `npm run check:templates` | OK: 11 template files |
 | canary, gitleaks (git history), scanner with denylist, greps | CLEAN |
 
@@ -45,3 +45,12 @@ The scratch folder was deleted afterwards. Step 5 (handing the master prompt to 
 
 - The two pending reviews above.
 - The case-study counts are as of 2026-12-27; update them if the five repos' records change after review.
+
+## Fix pass (2026-12-27)
+
+One pass of fixes before the owner's review, pushed as one push.
+
+- Case study totals updated for repo 1's new test and self-review finding: 681 tests, 16 self-review findings.
+- Coverage label corrected: the figure reported as lines (94.5%) was statements. Lines are 94.8%.
+- Dependabot: the `actions/checkout` and `actions/setup-node` updates were merged after CI passed on each; the TypeScript 7 group PR was closed, and TypeScript major updates are now ignored in `.github/dependabot.yml` (see `docs/DECISIONS.md`).
+- Gate re-run in a fresh clone at `10273a1`: canary caught by all three tools, gitleaks on full history clean, scanner with the private denylist 0 findings, 52 tests passed, two repeat runs green.
