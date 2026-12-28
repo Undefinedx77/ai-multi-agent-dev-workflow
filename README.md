@@ -65,11 +65,11 @@ From this repo's own test run:
 - **52 tests** in 4 files, all passing: the scanner, the golden-results loader and its example, the workflow checker, and the template checks (including the quickstart's copy-and-fill flow in a temp folder).
 - **Coverage of `patterns/` and `scripts/`: 94.8% of lines, 90.7% of branches** (CI fails under 80% for `patterns/`).
 
-From the five repositories built with this process (counts from their `SECURITY-AUDIT.md` and `REVIEW-REPORT.md` files; details in [docs/CASE-STUDY.md](docs/CASE-STUDY.md)):
+From the seven code repositories built with this process (counts from their `SECURITY-AUDIT.md` and `REVIEW-REPORT.md` files; details in [docs/CASE-STUDY.md](docs/CASE-STUDY.md)):
 
-- **681 tests** across the five repos.
-- **39 security findings**: 33 fixed, 4 accepted with a written reason, 2 documented, **0 open**.
-- **16 findings from the builder's own review**, recorded the same way.
+- **895 tests** across the seven repos.
+- **59 security findings**: 49 fixed, 5 accepted with a written reason, 5 documented, **0 open** in the files (one fix's old wording is still in a repository's git history; see the case study). 6 of them were found by the independent review.
+- **29 findings from the builder's own review**, recorded the same way.
 
 No time-saved or productivity figures: none were measured.
 
@@ -86,7 +86,7 @@ No time-saved or productivity figures: none were measured.
 
 ## How this was built
 
-Built with Claude Code. Reviewed by Joey Al and in a separate Claude session.
+Built with Claude Code. Independently reviewed in a separate Claude session. Details in REVIEW-REPORT.md.
 
 ## License and contact
 

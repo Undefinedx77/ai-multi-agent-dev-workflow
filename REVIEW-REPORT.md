@@ -5,11 +5,11 @@
 | Review | Status |
 |---|---|
 | Self-review during the build (Claude Code) | Done, below |
-| Joey Al | **Pending** |
-| Separate Claude session | **Pending** |
-| Gemini review | Not done (blocked); the "How this was built" line doesn't claim it |
+| Independent review | Separate Claude session on commit `3eb0ca4`, 2026-12-27. Findings: 1, all fixed or recorded (see "Independent review findings"). |
+| Owner review (Joey Al) | Not yet recorded |
+| Gemini review | Not done: the CLI's free sign-in no longer supports this client. Not claimed anywhere |
 
-The README's "How this was built" line ("Built with Claude Code. Reviewed by Joey Al and in a separate Claude session.") is **pending** until both reviews above are done. If either doesn't happen, the line must be changed before the repo goes public.
+The README's "How this was built" line is: "Built with Claude Code. Independently reviewed in a separate Claude session. Details in REVIEW-REPORT.md." The owner review is added to it, and to this table, once Joey Al confirms he has read the README on GitHub.
 
 ## Phase 5 results (fresh clone, commit `c28307a`)
 
@@ -43,7 +43,7 @@ The scratch folder was deleted afterwards. Step 5 (handing the master prompt to 
 
 ## Open items
 
-- The two pending reviews above.
+- The owner review (Joey Al), not yet recorded.
 - The case-study counts are as of 2026-12-27; update them if the five repos' records change after review.
 
 ## Fix pass (2026-12-27)
@@ -54,3 +54,11 @@ One pass of fixes before the owner's review, pushed as one push.
 - Coverage label corrected: the figure reported as lines (94.5%) was statements. Lines are 94.8%.
 - Dependabot: the `actions/checkout` and `actions/setup-node` updates were merged after CI passed on each; the TypeScript 7 group PR was closed, and TypeScript major updates are now ignored in `.github/dependabot.yml` (see `docs/DECISIONS.md`).
 - Gate re-run in a fresh clone at `10273a1`: canary caught by all three tools, gitleaks on full history clean, scanner with the private denylist 0 findings, 52 tests passed, two repeat runs green.
+
+## Independent review findings
+
+From the separate Claude session's review of commit `3eb0ca4` (2026-12-27).
+
+| ID | Severity | Finding | Fix |
+|---|---|---|---|
+| CR-08 | Low | The case study counted repos 1–5 only. | Extended to repos 1–7 from the records, with a section "What the independent review caught". README totals updated. |
