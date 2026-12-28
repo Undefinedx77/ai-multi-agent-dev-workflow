@@ -1,0 +1,47 @@
+# Review Report: ai-multi-agent-dev-workflow
+
+## Status
+
+| Review | Status |
+|---|---|
+| Self-review during the build (Claude Code) | Done, below |
+| Joey Al | **Pending** |
+| Separate Claude session | **Pending** |
+| Gemini review | Not done (blocked); the "How this was built" line doesn't claim it |
+
+The README's "How this was built" line ("Built with Claude Code. Reviewed by Joey Al and in a separate Claude session.") is **pending** until both reviews above are done. If either doesn't happen, the line must be changed before the repo goes public.
+
+## Phase 5 results (fresh clone, commit `c28307a`)
+
+| Check | Result |
+|---|---|
+| `npm ci`, `npm audit` | OK, 0 vulnerabilities |
+| typecheck (strict), lint | OK |
+| tests | 52 passed in 4 files, three runs, no flakes |
+| coverage (`patterns/`, `scripts/`) | 94.5% lines / 90.7% branches |
+| `npm run check:templates` | OK: 11 template files |
+| canary, gitleaks (git history), scanner with denylist, greps | CLEAN |
+
+## "Done when": the quickstart, followed in an empty folder
+
+Done on 2026-12-27 in a scratch folder, with a copy of this repo next to an empty `my-project`, running the commands in `docs/QUICKSTART.md` as written:
+
+1. `git init`; copy the templates, review prompts, scanner and template checker; rename the templates; move `CLAUDE.md` to the root. Result: `CLAUDE.md`, `process/` (5 records + 5 review-prompt files), `scripts/` (2 files).
+2. `.gitignore` lines and an empty `.scan-denylist`.
+3. `npx --yes tsx scripts/check-templates.ts --filled .` listed the unfilled placeholders by file and exited 1. After every placeholder was filled, it printed "All placeholders are filled." and exited 0.
+4. `npx --yes tsx scripts/scan-sensitive.ts .` printed `OK: 14 files scanned` and exited 0. With the canary file it printed `FAIL: 1 finding(s)`, `canary.txt:1 [github-token]`, and exited 1. The canary was deleted.
+
+The scratch folder was deleted afterwards. Step 5 (handing the master prompt to an agent) was not run end to end in the test.
+
+## Self-review findings
+
+| ID | Finding | Fix | Status |
+|---|---|---|---|
+| R-01 | The case study first said "five TypeScript libraries" among the eight repos; there are four, plus the profile README. | Corrected. | Fixed |
+| R-02 | The quickstart used `npx tsx`, which asks for confirmation before downloading `tsx` in a new project. | `npx --yes tsx`. | Fixed |
+| R-03 | The golden example's first draft had a hand calculation that didn't match its own rule. | Rewritten with one clear rule and the arithmetic for each case in the comment; tests check all three. | Fixed |
+
+## Open items
+
+- The two pending reviews above.
+- The case-study counts are as of 2026-12-27; update them if the five repos' records change after review.
